@@ -1,0 +1,109 @@
+/* A restrained, text-first academic homepage. */
+html {
+  background: #fff;
+}
+body {
+  margin: 0;
+  padding: 28px 20px 60px;
+  color: #111;
+  background: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.48;
+}
+main {
+  max-width: 760px;
+  margin: 0 auto;
+}
+h1 {
+  margin: 0 0 10px;
+  font-size: 30px;
+  line-height: 1.2;
+  font-weight: 600;
+}
+h2 {
+  margin: 25px 0 8px;
+  font-size: 19px;
+  line-height: 1.25;
+  font-weight: 600;
+}
+p {
+  margin: 12px 0;
+}
+a {
+  color: #0645ad;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+.profile {
+  margin-bottom: 22px;
+}
+.profile-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 16px;
+  padding: 0;
+  margin: 0;
+}
+.profile-links li {
+  display: inline;
+}
+.profile-links li + li::before {
+  content: "·";
+  color: #777;
+  margin-right: 16px;
+}
+ul {
+  padding-left: 25px;
+  margin: 8px 0 14px;
+}
+.education {
+  list-style: none;
+  padding-left: 0;
+}
+.education li {
+  margin: 5px 0;
+}
+.degree {
+  font-weight: 600;
+}
+.date {
+  color: #666;
+  font-size: .94em;
+}
+.portrait {
+  display: block;
+  width: 145px;
+  height: auto;
+  margin: 0 0 14px;
+}
+@media (max-width: 520px) {
+  body {
+    padding: 22px 17px 45px;
+    font-size: 14px;
+  }
+  h1 { font-size: 27px; }
+  h2 { font-size: 18px; }
+}
+
+h3 {
+  margin: 17px 0 5px;
+  font-size: 15px;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+.breadcrumbs {
+  margin: 0 0 20px;
+  color: #666;
+  font-size: 13px;
+}
+.page-intro {
+  margin: 12px 0 22px;
+}
+.back-link {
+  margin-top: 28px;
+}
