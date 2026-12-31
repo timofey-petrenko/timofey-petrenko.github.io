@@ -1,7 +1,6 @@
 # Timofey Petrenko — academic homepage
 
-A simple, text-first academic website inspired by the structure and restrained style of Kevin Zhou's homepage.
-
+A simple, text-first academic website, simple and restrained.
 ## Preview
 Open `index.html` in a browser.
 
